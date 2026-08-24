@@ -1,0 +1,46 @@
+{
+  "artboards": [
+    { "file": "Main.dc.html", "title": "A · SIGNAL", "x": 0, "y": 0, "w": 900, "h": 640 },
+    { "file": "Beacon.dc.html", "title": "B · BEACON", "x": 980, "y": 0, "w": 900, "h": 640 },
+    { "file": "Counter.dc.html", "title": "C · COUNTER", "x": 0, "y": 740, "w": 900, "h": 640 },
+    { "file": "Plan.dc.html", "title": "D · PLAN", "x": 980, "y": 740, "w": 900, "h": 640 }
+  ],
+  "annotations": [
+    {
+      "id": "brief",
+      "x": -360,
+      "y": 0,
+      "w": 300,
+      "text": "LOCALDROP — direction sketches\n\nA single-purpose web UI: drop a file on the machine running it, get a link anyone on the same network can open. No account, no cloud.\n\nFour directions, four different bets. Pick one (or take pieces from several) and I'll build it out properly — drop states, the recipient's download page, empty and error states, mobile."
+    },
+    {
+      "id": "axis-a",
+      "x": -360,
+      "y": 300,
+      "w": 300,
+      "text": "A · SIGNAL — the dense tool.\nDark, monospace throughout, everything on one screen at a glance. Reads like network equipment.\nBet: you'll live in this all day and want data, not decoration.\nTradeoff: unfriendly to a guest who just wants their file."
+    },
+    {
+      "id": "axis-b",
+      "x": -360,
+      "y": 560,
+      "w": 300,
+      "text": "B · BEACON — the room-scale kiosk.\nEnormous type, the address readable across an office, a QR code to skip typing it.\nBet: the hard part is getting other people onto the link at all.\nTradeoff: burns the whole screen on three files."
+    },
+    {
+      "id": "axis-c",
+      "x": -360,
+      "y": 820,
+      "w": 300,
+      "text": "C · COUNTER — warm and physical.\nPaper ground, serif, each share a tear-off slip with a perforated edge.\nBet: handing someone a file should feel like handing them something.\nTradeoff: the metaphor costs density, and it's the least serious-looking of the four."
+    },
+    {
+      "id": "axis-d",
+      "x": -360,
+      "y": 1120,
+      "w": 300,
+      "text": "D · PLAN — Swiss and systematic.\nVisible column grid, hairline rules, numbered rows, one red.\nBet: precision reads as trustworthy, which matters when the whole pitch is \"your files stay here\".\nTradeoff: the most conventional of the four — safe, not memorable."
+    }
+  ],
+  "launch": { "view": "canvas" }
+}

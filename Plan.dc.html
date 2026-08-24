@@ -1,0 +1,126 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap">
+  <style>
+    body { margin: 0; }
+    a { color: #e2231a; }
+    a:hover { color: #b31a13; }
+  </style>
+</helmet>
+<div style="position: relative; width: 900px; height: 640px; overflow: hidden; background: #ffffff; color: #111111; font-family: 'Archivo', system-ui, sans-serif; display: flex; flex-direction: column;">
+
+  <div style="position: absolute; inset: 0; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: 100%; padding: 0 40px; pointer-events: none;">
+    <span style="border-left: 1px solid #f0f0f0;"></span>
+    <span style="border-left: 1px solid #f0f0f0;"></span>
+    <span style="border-left: 1px solid #f0f0f0;"></span>
+    <span style="border-left: 1px solid #f0f0f0;"></span>
+    <span style="border-left: 1px solid #f0f0f0;"></span>
+    <span style="border-left: 1px solid #f0f0f0;"></span>
+    <span style="border-left: 1px solid #f0f0f0;"></span>
+    <span style="border-left: 1px solid #f0f0f0;"></span>
+    <span style="border-left: 1px solid #f0f0f0;"></span>
+    <span style="border-left: 1px solid #f0f0f0;"></span>
+    <span style="border-left: 1px solid #f0f0f0;"></span>
+    <span style="border-left: 1px solid #f0f0f0; border-right: 1px solid #f0f0f0;"></span>
+  </div>
+
+  <div style="position: relative; display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; padding: 26px 40px 12px; border-bottom: 2px solid #111111; flex: 0 0 auto;">
+    <div style="display: flex; align-items: baseline; gap: 14px;">
+      <span style="font-size: 26px; font-weight: 700; letter-spacing: -0.02em;">Localdrop</span>
+      <span style="font-size: 10px; font-weight: 600; letter-spacing: 0.18em; color: #e2231a;">FILE TRANSFER / LAN</span>
+    </div>
+    <div style="display: flex; align-items: baseline; gap: 26px; font-size: 11px; font-weight: 500; letter-spacing: 0.1em; color: #6b6b6b;">
+      <span>192.168.1.24:8080</span>
+      <span>DEV 02</span>
+      <span style="color: #e2231a;">ONLINE</span>
+    </div>
+  </div>
+
+  <div style="position: relative; padding: 22px 40px 18px; flex: 0 0 auto;">
+    <div style="position: relative; height: 106px; border: 2px solid #e2231a; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 0 22px;">
+      <span style="position: absolute; top: -2px; left: -2px; width: 12px; height: 12px; border-top: 4px solid #111111; border-left: 4px solid #111111;"></span>
+      <span style="position: absolute; top: -2px; right: -2px; width: 12px; height: 12px; border-top: 4px solid #111111; border-right: 4px solid #111111;"></span>
+      <span style="position: absolute; bottom: -2px; left: -2px; width: 12px; height: 12px; border-bottom: 4px solid #111111; border-left: 4px solid #111111;"></span>
+      <span style="position: absolute; bottom: -2px; right: -2px; width: 12px; height: 12px; border-bottom: 4px solid #111111; border-right: 4px solid #111111;"></span>
+      <div style="display: flex; flex-direction: column; gap: 4px;">
+        <span style="font-size: 22px; font-weight: 600; letter-spacing: -0.01em;">Drop files to share them</span>
+        <span style="font-size: 11px; font-weight: 500; letter-spacing: 0.1em; color: #6b6b6b;">OR CLICK TO SELECT · MAX 2 GB PER FILE</span>
+      </div>
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#e2231a" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter">
+        <path d="M12 3v13"></path>
+        <path d="M6 10.5 12 16.5 18 10.5"></path>
+        <path d="M3.5 20.5h17"></path>
+      </svg>
+    </div>
+  </div>
+
+  <div style="position: relative; padding: 0 40px; flex: 1 1 auto; min-height: 0;">
+    <div style="display: grid; grid-template-columns: 34px minmax(0, 1fr) 92px 78px 104px 84px; align-items: center; height: 24px; border-bottom: 2px solid #111111; font-size: 9px; font-weight: 700; letter-spacing: 0.16em; color: #111111;">
+      <span>NO</span>
+      <span>FILE</span>
+      <span style="text-align: right;">SIZE</span>
+      <span style="text-align: right;">GRABS</span>
+      <span style="text-align: right;">EXPIRES</span>
+      <span style="text-align: right;">ACTION</span>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 34px minmax(0, 1fr) 92px 78px 104px 84px; align-items: center; height: 38px; border-bottom: 1px solid #e6e6e6; font-size: 14px;">
+      <span style="font-weight: 600; color: #e2231a;">01</span>
+      <span style="font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">quarterly-report.pdf</span>
+      <span style="text-align: right; font-size: 12px; color: #6b6b6b;">4.2 MB</span>
+      <span style="text-align: right; font-size: 12px; color: #6b6b6b;">3</span>
+      <span style="text-align: right; font-size: 12px; color: #6b6b6b;">6h 12m</span>
+      <span style="text-align: right; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #e2231a;">COPY LINK</span>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 34px minmax(0, 1fr) 92px 78px 104px 84px; align-items: center; height: 38px; border-bottom: 1px solid #e6e6e6; font-size: 14px;">
+      <span style="font-weight: 600; color: #e2231a;">02</span>
+      <span style="font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">site-photos.zip</span>
+      <span style="text-align: right; font-size: 12px; color: #6b6b6b;">288 MB</span>
+      <span style="text-align: right; font-size: 12px; color: #6b6b6b;">0</span>
+      <span style="text-align: right; font-size: 12px; color: #6b6b6b;">23h 04m</span>
+      <span style="text-align: right; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #e2231a;">COPY LINK</span>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 34px minmax(0, 1fr) 92px 78px 104px 84px; align-items: center; height: 38px; border-bottom: 1px solid #e6e6e6; font-size: 14px;">
+      <span style="font-weight: 600; color: #e2231a;">03</span>
+      <span style="font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">install-notes.md</span>
+      <span style="text-align: right; font-size: 12px; color: #6b6b6b;">11 KB</span>
+      <span style="text-align: right; font-size: 12px; color: #6b6b6b;">7</span>
+      <span style="text-align: right; font-size: 12px; color: #6b6b6b;">2d 08h</span>
+      <span style="text-align: right; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #e2231a;">COPY LINK</span>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 34px minmax(0, 1fr) 92px 78px 104px 84px; align-items: center; height: 38px; border-bottom: 1px solid #e6e6e6; font-size: 14px;">
+      <span style="font-weight: 600; color: #e2231a;">04</span>
+      <span style="font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">firmware-v2.4.1.bin</span>
+      <span style="text-align: right; font-size: 12px; color: #6b6b6b;">19 MB</span>
+      <span style="text-align: right; font-size: 12px; color: #6b6b6b;">1</span>
+      <span style="text-align: right; font-size: 12px; color: #6b6b6b;">51m</span>
+      <span style="text-align: right; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #e2231a;">COPY LINK</span>
+    </div>
+  </div>
+
+  <div style="position: relative; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 40px 22px; font-size: 10px; font-weight: 600; letter-spacing: 0.14em; color: #6b6b6b; flex: 0 0 auto;">
+    <span>4 FILES · 311 MB HELD</span>
+    <span>NO ACCOUNT · NO CLOUD · LAN ONLY</span>
+  </div>
+
+</div>
+</x-dc>
+<script data-dc-script data-props='{"$preview":{"width":900,"height":640}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

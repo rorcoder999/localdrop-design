@@ -1,0 +1,114 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&display=swap">
+  <style>
+    body { margin: 0; }
+    a { color: #e8a33d; }
+    a:hover { color: #f5c07d; }
+  </style>
+</helmet>
+<div style="width: 900px; height: 640px; overflow: hidden; background: #0e100f; color: #d9dedb; font-family: 'DM Mono', ui-monospace, monospace; font-size: 13px; line-height: 1.5; display: flex; flex-direction: column;">
+
+  <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 0 20px; height: 44px; border-bottom: 1px solid #23282a; flex: 0 0 auto;">
+    <div style="display: flex; align-items: center; gap: 10px;">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="#e8a33d" stroke-width="1.25" stroke-linecap="square">
+        <path d="M8 1.5v9"></path>
+        <path d="M4.5 7 8 10.5 11.5 7"></path>
+        <path d="M2 12.5h12"></path>
+      </svg>
+      <span style="font-size: 12px; letter-spacing: 0.22em; color: #d9dedb;">LOCALDROP</span>
+    </div>
+    <div style="display: flex; align-items: center; gap: 18px; font-size: 12px; color: #6f7b76;">
+      <span style="color: #e8a33d;">http://192.168.1.24:8080</span>
+      <span>2 devices</span>
+    </div>
+  </div>
+
+  <div style="padding: 20px; flex: 0 0 auto;">
+    <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; height: 118px; border: 1px dashed #3d4442; background: #121514;">
+      <span style="font-size: 13px; letter-spacing: 0.16em; color: #9aa5a1;">DROP FILES &nbsp;/&nbsp; CLICK TO SELECT</span>
+      <span style="font-size: 11px; color: #57615d;">2 GB per file &nbsp;·&nbsp; nothing leaves this network</span>
+    </div>
+  </div>
+
+  <div style="padding: 0 20px; flex: 1 1 auto; min-height: 0;">
+    <div style="display: grid; grid-template-columns: minmax(0, 1fr) 84px 92px 92px 96px; gap: 0; align-items: center; height: 26px; border-bottom: 1px solid #23282a; font-size: 10px; letter-spacing: 0.14em; color: #57615d;">
+      <span style="padding: 0 8px;">NAME</span>
+      <span style="padding: 0 8px; text-align: right;">SIZE</span>
+      <span style="padding: 0 8px; text-align: right;">GRABS</span>
+      <span style="padding: 0 8px; text-align: right;">EXPIRES</span>
+      <span style="padding: 0 8px; text-align: right;">LINK</span>
+    </div>
+
+    <div style="display: grid; grid-template-columns: minmax(0, 1fr) 84px 92px 92px 96px; align-items: center; height: 34px; border-bottom: 1px solid #1a1e1d; background: #141817;">
+      <span style="padding: 0 8px; color: #d9dedb; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">quarterly-report.pdf</span>
+      <span style="padding: 0 8px; text-align: right; color: #8b9591;">4.2 MB</span>
+      <span style="padding: 0 8px; text-align: right; color: #8b9591;">3</span>
+      <span style="padding: 0 8px; text-align: right; color: #8b9591;">6h 12m</span>
+      <span style="padding: 0 8px; text-align: right; color: #e8a33d;">copy</span>
+    </div>
+
+    <div style="display: grid; grid-template-columns: minmax(0, 1fr) 84px 92px 92px 96px; align-items: center; height: 34px; border-bottom: 1px solid #1a1e1d;">
+      <span style="padding: 0 8px; color: #d9dedb; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">site-photos.zip</span>
+      <span style="padding: 0 8px; text-align: right; color: #8b9591;">288 MB</span>
+      <span style="padding: 0 8px; text-align: right; color: #8b9591;">0</span>
+      <span style="padding: 0 8px; text-align: right; color: #8b9591;">23h 04m</span>
+      <span style="padding: 0 8px; text-align: right; color: #e8a33d;">copy</span>
+    </div>
+
+    <div style="display: grid; grid-template-columns: minmax(0, 1fr) 84px 92px 92px 96px; align-items: center; height: 34px; border-bottom: 1px solid #1a1e1d; background: #141817;">
+      <span style="padding: 0 8px; color: #d9dedb; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">install-notes.md</span>
+      <span style="padding: 0 8px; text-align: right; color: #8b9591;">11 KB</span>
+      <span style="padding: 0 8px; text-align: right; color: #8b9591;">7</span>
+      <span style="padding: 0 8px; text-align: right; color: #8b9591;">2d 08h</span>
+      <span style="padding: 0 8px; text-align: right; color: #e8a33d;">copy</span>
+    </div>
+
+    <div style="display: grid; grid-template-columns: minmax(0, 1fr) 84px 92px 92px 96px; align-items: center; height: 34px; border-bottom: 1px solid #1a1e1d;">
+      <span style="padding: 0 8px; color: #d9dedb; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">firmware-v2.4.1.bin</span>
+      <span style="padding: 0 8px; text-align: right; color: #8b9591;">19 MB</span>
+      <span style="padding: 0 8px; text-align: right; color: #8b9591;">1</span>
+      <span style="padding: 0 8px; text-align: right; color: #8b9591;">51m</span>
+      <span style="padding: 0 8px; text-align: right; color: #e8a33d;">copy</span>
+    </div>
+
+    <div style="display: grid; grid-template-columns: minmax(0, 1fr) 84px 92px 92px 96px; align-items: center; height: 34px; border-bottom: 1px solid #1a1e1d; background: #141817;">
+      <span style="padding: 0 8px; color: #9aa5a1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">scan-0042.jpg</span>
+      <span style="padding: 0 8px; text-align: right; color: #8b9591;">2.8 MB</span>
+      <span style="padding: 0 8px; text-align: right; color: #8b9591;">12</span>
+      <span style="padding: 0 8px; text-align: right; color: #57615d;">expired</span>
+      <span style="padding: 0 8px; text-align: right; color: #57615d;">—</span>
+    </div>
+
+    <div style="display: flex; align-items: center; gap: 8px; height: 34px; padding: 0 8px; color: #3d4442; font-size: 12px;">
+      <span>uploading &nbsp;archive-2024.tar.gz</span>
+      <span style="flex: 1 1 auto; height: 1px; background: #23282a; position: relative; overflow: hidden;">
+        <span style="position: absolute; inset: 0 62% 0 0; background: #e8a33d;"></span>
+      </span>
+      <span style="color: #8b9591;">38% · 14 MB/s</span>
+    </div>
+  </div>
+
+  <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 0 20px; height: 28px; border-top: 1px solid #23282a; font-size: 11px; color: #57615d; flex: 0 0 auto;">
+    <span>5 files · 314 MB held</span>
+    <span>LAN only · no account · no cloud</span>
+  </div>
+
+</div>
+</x-dc>
+<script data-dc-script data-props='{"$preview":{"width":900,"height":640}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>
